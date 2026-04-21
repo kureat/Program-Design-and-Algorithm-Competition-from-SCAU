@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1742113484 source:d:\c_project\c++\18715\main.cpp
+	<iostream>
+	<stdio.h>
+	<string.h>
+	<stack>
+

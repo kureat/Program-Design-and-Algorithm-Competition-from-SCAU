@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1742191530 source:d:\c_project\c++\19071\main.cpp
+	<iostream>
+	<vector>
+	<set>
+

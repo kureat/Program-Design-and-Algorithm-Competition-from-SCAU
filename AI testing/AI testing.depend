@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1743320243 source:d:\c_project\c++\ai testing\main.cpp
+	<iostream>
+	<string>
+	"LoadAndEoroll.h"
+
+1743320199 d:\c_project\c++\ai testing\loadandeoroll.h
+

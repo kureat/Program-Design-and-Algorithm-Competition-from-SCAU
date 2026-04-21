@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1740143436 source:d:\first\c++1\main.cpp
+	<stdio.h>
+	<malloc.h>
+
+1740143698 source:d:\first\8576\main.cpp
+	<stdio.h>
+	<malloc.h>
+
